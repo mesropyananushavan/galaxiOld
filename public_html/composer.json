@@ -1,0 +1,35 @@
+{
+  "name": "wdevelop/galaxy-bonus-system",
+  "description": "project for collecting",
+  "minimum-stability": "stable",
+  "homepage": "https://gitlab.com/wdevelop/galaxy-bonus-system",
+  "license": "BSD-3-Clause",
+  "support": {
+    "issues": "https://gitlab.com/wdevelop/galaxy-bonus-system/issues?scope=all&utf8=%E2%9C%93&state=opened",
+    "source": "https://gitlab.com/wdevelop/galaxy-bonus-system"
+  },
+  "authors": [
+    {
+      "name": "artyom",
+      "email": "artyom.o@smartrest.am"
+    }
+  ],
+  "require": {
+    "php": "~5.6.0",
+    "phpmailer/phpmailer": "^6.2"
+  },
+  "config": {
+    "process-timeout": 1800,
+    "optimize-autoloader": true,
+    "platform": {
+      "php": "5.6.5"
+    },
+    "preferred-install": "dist"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://asset-packagist.org"
+    }
+  ]
+}
